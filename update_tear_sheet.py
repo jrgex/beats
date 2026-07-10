@@ -7,8 +7,6 @@ and writes a styled Excel tear sheet to output/.
 
 import sys
 import math
-import os
-from datetime import datetime, date
 from pathlib import Path
 
 import numpy as np
